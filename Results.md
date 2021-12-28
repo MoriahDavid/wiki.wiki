@@ -10,7 +10,13 @@
 
 #### :small_orange_diamond: The results in TSP algorithm:
 
-Computer specifications:
-OS: windows 10 64bit
-RAM: 16.0 GB
-processor: Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz   2.11 GHz
+<br />
+
+**Computer specifications:** <br />
+
+* OS: windows 10 64bit <br />
+
+* RAM: 16.0 GB <br />
+
+* processor: Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz   2.11 GHz <br />
+
